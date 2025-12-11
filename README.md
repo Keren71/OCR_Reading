@@ -1,51 +1,36 @@
+# Printed Text Scanner – PyQt5 + PyTesseract
 
-WHAT THIS IS
-A single-file PyQt5 application that demonstrates printed-text OCR using
-PyTesseract. Features:
- - GUI window (PyQt5)
- - Load image from disk
- - Live camera input (OpenCV VideoCapture)
- - Capture current camera frame into the app
- - ROI selection (click-drag on the image)
- - Run OCR on full image or ROI
- - Preprocessing (grayscale, thresholding, denoise) before OCR
- - Overlay preview (bounding boxes + recognized text) drawn on the image
- - Extracted text shown in a text area inside the GUI
+A lightweight GUI application for scanning printed text using PyTesseract integrated with PyQt5 and OpenCV.
 
-DEPENDENCIES
- - Python 3.8+
- - PyQt5
- - opencv-python
- - pytesseract
- - Pillow
- - numpy
+## ✨ Features
 
-Install with pip:
-    pip install pyqt5 opencv-python pytesseract pillow numpy
+- Modern PyQt5 interface
+- Load images from disk
+- Live camera preview + frame capture
+- ROI selection (click + drag)
+- OCR on full image or ROI
+- Image preprocessing for better accuracy
+- Overlay visualization (bounding boxes + recognized text)
+- Extracted text displayed inside the app
 
-TESSERACT
-You must have Tesseract OCR installed on your system.
- - Windows: install from https://github.com/tesseract-ocr/tesseract and set
-   pytesseract.pytesseract.tesseract_cmd to the tesseract.exe path (see code comments).
- - macOS: `brew install tesseract`
- - Linux (Ubuntu/Debian): `sudo apt install tesseract-ocr`
+## 📦 Requirements
 
-HOW TO RUN
-    python ocr_gui_pyqt5_app.py
+Install dependencies:
 
-VIDEO DEMO SUGGESTIONS (20-40s)
- - Launch app
- - Click "Load Image" and choose a printed-text photo
- - Draw an ROI around part of the image (optional)
- - Click "Run OCR" and show the extracted text in the GUI
- - Start camera, point to printed material, click "Capture Frame", run OCR
+```bash
+pip install pyqt5 opencv-python pytesseract pillow numpy
+```
 
-SUBMISSION
- - Put this file in a GitHub repo with this README text or include the README
-   separately.
- - Record a 20-40s video demonstrating OCR working as above.
+## 🔧 Tesseract Installation
 
+You must install Tesseract OCR:
 
---- END README ---
+- **Windows**: Install from the official page and set the tesseract.exe path.
+- **macOS**: `brew install tesseract`
+- **Linux (Ubuntu/Debian)**: `sudo apt install tesseract-ocr`
 
+## ▶️ Run the App
 
+```bash
+python ocr_gui_pyqt5_app.py
+```
